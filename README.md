@@ -1,8 +1,11 @@
 ﻿# Emotion Communication Window
 
-Connected Hugging Face Space: [elaine27/emotion-communication-window](https://huggingface.co/spaces/elaine27/emotion-communication-window)
+A static Traditional Chinese SEL communication practice page.
 
-Git remote: `origin` → `https://huggingface.co/spaces/elaine27/emotion-communication-window` (branch: `main`).
+- Live app: https://emotional-communication-corner.vercel.app
+- GitHub repository: https://github.com/elaine0827714-design/Emotional-Communication-Corner
+- Original Hugging Face Space: https://huggingface.co/spaces/elaine27/emotion-communication-window
 
-A Git client is needed to fetch or push code; it is not available in this environment.
+## Deployment
 
+Vercel serves `index.html` from the `main` branch. New commits pushed to `main` create production deployments. No build command is required.
