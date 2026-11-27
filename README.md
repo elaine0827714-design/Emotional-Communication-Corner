@@ -1,4 +1,12 @@
-﻿# Emotion Communication Window
+---
+title: 情緒溝通小視窗
+emoji: 🌿
+colorFrom: green
+colorTo: yellow
+sdk: static
+pinned: false
+---
+# Emotion Communication Window
 
 A static Traditional Chinese SEL communication practice page.
 
